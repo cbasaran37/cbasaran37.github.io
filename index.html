@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WoofPow Games</title>
+<style>
+  :root {
+    --kagit: #f6f1e4;
+    --murekkep: #26170d;
+    --soluk: #6b5a46;
+    --cizgi: #ddd0b6;
+    --vurgu: #b8601f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --kagit: #17120c;
+      --murekkep: #ece2d0;
+      --soluk: #a2917a;
+      --cizgi: #3a2f22;
+      --vurgu: #e8864a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--kagit);
+    color: var(--murekkep);
+    font: 16px/1.65 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 42rem; margin: 0 auto; padding: 3.5rem 1rem 5rem; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .3rem; }
+  .alt { color: var(--soluk); margin: 0 0 2.5rem; }
+  h2 {
+    font-size: 1.05rem; margin: 2.5rem 0 .7rem;
+    padding-top: 1.25rem; border-top: 1px solid var(--cizgi);
+  }
+  .oyun {
+    background: rgba(184, 96, 31, .10);
+    border-left: 3px solid var(--vurgu);
+    padding: 1rem 1.15rem; border-radius: 0 6px 6px 0;
+  }
+  .oyun h3 { margin: 0 0 .3rem; font-size: 1.12rem; }
+  .oyun p { margin: .35rem 0; }
+  a { color: var(--vurgu); }
+  ul { padding-left: 1.2rem; }
+  li { margin: .3rem 0; }
+  footer {
+    margin-top: 3.5rem; padding-top: 1.25rem;
+    border-top: 1px solid var(--cizgi);
+    color: var(--soluk); font-size: .88rem;
+  }
+  .en { margin-top: 3rem; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>WoofPow Games</h1>
+<p class="alt">Bağımsız mobil oyun stüdyosu · Ankara</p>
+
+<h2>Oyunlar</h2>
+
+<div class="oyun">
+  <h3>Son Havlama</h3>
+  <p>Mahallenin en cesur köpeği ol. Rakunlardan uzaylılara, sokağı 20 dakika
+  boyunca savun. El boyaması bir survivor-like.</p>
+  <p>
+    <a href="https://play.google.com/store/apps/details?id=com.cbasaran.sonhavlama">Google Play'de</a>
+    ·
+    <a href="https://cbasaran37.github.io/sonhavlama-gizlilik/">Gizlilik politikası</a>
+  </p>
+</div>
+
+<h2>İletişim</h2>
+<p><a href="mailto:woofpowgames@gmail.com">woofpowgames@gmail.com</a></p>
+
+<section class="en" lang="en">
+  <h2>In English</h2>
+  <p>WoofPow Games is an independent mobile game studio based in Ankara, Turkey.</p>
+  <p><strong>The Last Bark</strong> (Son Havlama) — be the bravest dog on the
+  street and survive twenty minutes against raccoons, zombie cats and, in the
+  end, an alien invasion. A hand-painted survivor-like.</p>
+  <p>
+    <a href="https://play.google.com/store/apps/details?id=com.cbasaran.sonhavlama">On Google Play</a>
+    ·
+    <a href="https://cbasaran37.github.io/sonhavlama-gizlilik/">Privacy policy</a>
+  </p>
+  <p>Contact: <a href="mailto:woofpowgames@gmail.com">woofpowgames@gmail.com</a></p>
+</section>
+
+<footer>
+  WoofPow Games · <code>app-ads.txt</code>:
+  <a href="https://cbasaran37.github.io/app-ads.txt">/app-ads.txt</a>
+</footer>
+
+</main>
+</body>
+</html>
